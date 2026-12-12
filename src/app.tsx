@@ -298,6 +298,7 @@ function App() {
                     ["WALK", "#880000"],
                     ["CAR", "#884100"],
                     ["BUS", "#887500"],
+                    ["TRAM", "#008800"],
                     ["BICYCLE", "#000088"],
                   ]
                 }, },
@@ -320,8 +321,8 @@ function App() {
                     ["BUS", "#ffea00"],
                     // ["Prowl Line", "#ffea00"],
                     // ["U-PARK", "#00ff00"],
-                    // ["The Hop", "#0000ff"],
-                    ["BICYCLE", "#0000ff"],
+                    ["TRAM", "#00ff00"],
+                    ["BICYCLE", "#25254b"],
                   ]
                 }, },
       });
